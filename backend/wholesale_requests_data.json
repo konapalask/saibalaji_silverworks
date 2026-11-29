@@ -35,7 +35,7 @@
     "status": "QUOTE_ISSUED",
     "created_at": "2026-08-29T08:13:44.001Z",
     "createdAt": "2026-10-17T09:41:14.536Z",
-    "updatedAt": "2026-11-08T17:37:37.383Z"
+    "updatedAt": "2026-11-26T08:37:25.521Z"
   },
   {
     "id": 2,
@@ -64,7 +64,7 @@
     "status": "QUOTE_ISSUED",
     "created_at": "2026-08-29T08:23:01.307Z",
     "createdAt": "2026-10-17T09:41:14.536Z",
-    "updatedAt": "2026-11-08T17:37:37.383Z"
+    "updatedAt": "2026-11-26T08:37:25.521Z"
   },
   {
     "id": 3,
@@ -93,7 +93,7 @@
     "status": "QUOTE_ISSUED",
     "created_at": "2026-08-29T08:33:44.205Z",
     "createdAt": "2026-10-17T09:41:14.536Z",
-    "updatedAt": "2026-11-08T17:37:37.383Z"
+    "updatedAt": "2026-11-26T08:37:25.521Z"
   },
   {
     "id": 4,
@@ -149,7 +149,7 @@
     "status": "QUOTE_ISSUED",
     "created_at": "2026-08-29T08:41:13.064Z",
     "createdAt": "2026-10-17T09:41:14.536Z",
-    "updatedAt": "2026-11-08T17:37:37.383Z"
+    "updatedAt": "2026-11-26T08:37:25.521Z"
   },
   {
     "id": 5,
@@ -205,7 +205,7 @@
     "status": "PENDING",
     "created_at": "2026-08-29T08:43:58.057Z",
     "createdAt": "2026-10-17T09:41:14.536Z",
-    "updatedAt": "2026-11-08T17:37:37.383Z"
+    "updatedAt": "2026-11-26T08:37:25.521Z"
   },
   {
     "id": 6,
@@ -265,7 +265,7 @@
     "created_at": "2026-08-29T08:51:41.043Z",
     "updated_at": "2026-09-04T11:26:17.733Z",
     "createdAt": "2026-10-17T09:41:14.536Z",
-    "updatedAt": "2026-11-08T17:37:37.383Z"
+    "updatedAt": "2026-11-26T08:37:25.521Z"
   },
   {
     "id": 7,
@@ -337,7 +337,7 @@
     "status": "Order Accepted",
     "created_at": "2026-08-29T08:56:12.494Z",
     "createdAt": "2026-10-17T09:41:14.536Z",
-    "updatedAt": "2026-11-08T17:37:37.383Z"
+    "updatedAt": "2026-11-26T08:37:25.521Z"
   },
   {
     "id": 8,
@@ -369,22 +369,19 @@
     "request_number": "SBS-QT-457326",
     "state": "Andhra Pradesh ",
     "status": "PENDING",
-    "updatedAt": "2026-11-08T17:37:37.383Z",
+    "updatedAt": "2026-11-26T08:37:25.521Z",
     "user_id": 19
   },
   {
     "id": 9,
-    "request_number": "SBS-QT-245456",
-    "user_id": 20,
-    "company_name": "RAGHAVENDRA JEWELLERS",
-    "contact_person": "Aravind",
-    "phone": "7702226402",
-    "email": "aravindsirvi.222@gmail.com",
-    "gstin": "",
     "address": "2 /1A keesara",
     "city": "Hyderabad",
-    "state": "Telangana",
-    "pincode": "501301",
+    "company_name": "RAGHAVENDRA JEWELLERS",
+    "contact_person": "Aravind",
+    "createdAt": "2026-11-26T08:37:25.521Z",
+    "created_at": "2026-11-26T08:37:25.456Z",
+    "email": "aravindsirvi.222@gmail.com",
+    "gstin": "",
     "items": [
       {
         "product_id": 172,
@@ -400,7 +397,12 @@
         "notes": ""
       }
     ],
+    "phone": "7702226402",
+    "pincode": "501301",
+    "request_number": "SBS-QT-245456",
+    "state": "Telangana",
     "status": "PENDING",
-    "created_at": "2026-11-26T08:37:25.456Z"
+    "updatedAt": "2026-11-26T08:37:25.521Z",
+    "user_id": 20
   }
 ]
